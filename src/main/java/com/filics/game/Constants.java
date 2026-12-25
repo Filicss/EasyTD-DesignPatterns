@@ -1,7 +1,5 @@
 package com.filics.game;
 
-import com.filics.game.gameobject.Coordinate;
-
 public class Constants {
 
     //    public static final int GAME_WIDTH = 1280;

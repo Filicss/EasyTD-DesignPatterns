@@ -1,10 +1,10 @@
 package com.filics.game.gameobject;
 
-public class Coordinate {
+public class Tower {
     private int x;
     private int y;
 
-    public Coordinate(int x, int y) {
+    public Tower(int x, int y) {
         this.x = x;
         this.y = y;
     }
