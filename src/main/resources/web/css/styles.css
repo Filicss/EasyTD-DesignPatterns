@@ -1,0 +1,61 @@
+:root {
+    --grid-row: 8;
+    --grid-column: 12;
+    --grid-length: 150px;
+    --grid-gap: 2px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    color: #eee;
+}
+
+#game-container {
+    display: flex;
+    height: 100vh;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#game-map {
+    display: grid;
+    grid-template-columns: repeat(var(--grid-column), var(--grid-length));
+    grid-template-rows: repeat(var(--grid-row), var(--grid-length));
+
+    gap: var(--grid-gap);
+
+    .map-grid {
+        width: var(--grid-length);
+        height: var(--grid-length);
+
+        border: 1px solid black;
+    }
+
+    .grass {
+        background-color: greenyellow;
+    }
+
+    .path {
+        background-color: burlywood;
+    }
+}
+
+/* .map-grid {
+    width: var(--grid-length);
+    height: var(--grid-length);
+
+    border: 1px solid black;
+}
+
+.grass {
+    background-color: greenyellow;
+} */
